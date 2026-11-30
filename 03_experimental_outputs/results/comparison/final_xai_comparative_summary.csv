@@ -1,0 +1,15 @@
+Evaluation Metric,LRP-ZBox,Grad-CAM
+Explanation type,Pixel-level relevance,Region-level activation
+Native spatial resolution,255 x 255,15 x 15
+Displayed heatmap resolution,255 x 255,255 x 255
+Positive evidence,Supported,Supported
+Negative evidence,Supported,Not represented
+Samples evaluated,8,8
+Mean MRF deletion AUC,0.592,0.3398
+Mean LRF deletion AUC,0.6283,0.4919
+Mean random deletion AUC,0.3846,0.3846
+MRF better than random,4/8,4/8
+Lower MRF AUC than other method,4/8,4/8
+Correct prediction MRF AUC,0.4536,0.4385
+Incorrect prediction MRF AUC,0.7304,0.241
+Model retraining required,No,No

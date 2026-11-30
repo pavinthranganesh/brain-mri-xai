@@ -221,3 +221,61 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ==========================================
+# Brain MRI XAI Assignment
+# ==========================================
+
+# Original MRI datasets
+data/
+datasets/
+brain_mri/
+training/
+testing/
+Training/
+Testing/
+
+# Trained model checkpoints
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Sensitive configuration
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+
+# Compressed archives
+*.zip
+*.rar
+*.7z
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.log

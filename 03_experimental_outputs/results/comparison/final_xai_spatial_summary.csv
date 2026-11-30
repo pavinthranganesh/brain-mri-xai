@@ -1,0 +1,5 @@
+Spatial Agreement Metric,Score
+Mean Pearson correlation,0.0312
+Mean Spearman correlation,0.0034
+Mean IoU,0.0632
+Mean Dice coefficient,0.1171

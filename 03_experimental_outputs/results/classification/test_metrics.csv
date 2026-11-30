@@ -1,0 +1,2 @@
+best_epoch,test_images,correct_predictions,incorrect_predictions,test_loss,test_accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,evaluation_time_seconds
+10,394,280,114,1.702226709962118,0.7106598984771574,0.7756919370001014,0.7014438195959936,0.6968814799912755,0.690393730240658,5.054886597000404

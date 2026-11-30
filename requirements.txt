@@ -1,0 +1,91 @@
+# Deep learning
+torch
+torchvision
+
+# Numerical computing and data processing
+numpy
+pandas
+scipy
+
+# Machine learning and evaluation
+scikit-learn
+
+# Image processing
+Pillow
+opencv-python
+
+# Data visualisation
+matplotlib
+seaborn
+
+# Explainable AI supporting modules
+lime
+shap
+
+# Jupyter notebook environment
+jupyter
+ipykernel
+ipywidgets
+
+# Progress monitoring
+tqdm# Deep learning
+torch
+torchvision
+
+# Numerical computing and data processing
+numpy
+pandas
+scipy
+
+# Machine learning and evaluation
+scikit-learn
+
+# Image processing
+Pillow
+opencv-python
+
+# Data visualisation
+matplotlib
+seaborn
+
+# Explainable AI supporting modules
+lime
+shap
+
+# Jupyter notebook environment
+jupyter
+ipykernel
+ipywidgets
+
+# Progress monitoring
+tqdm# Deep learning
+torch
+torchvision
+
+# Numerical computing and data processing
+numpy
+pandas
+scipy
+
+# Machine learning and evaluation
+scikit-learn
+
+# Image processing
+Pillow
+opencv-python
+
+# Data visualisation
+matplotlib
+seaborn
+
+# Explainable AI supporting modules
+lime
+shap
+
+# Jupyter notebook environment
+jupyter
+ipykernel
+ipywidgets
+
+# Progress monitoring
+tqdm
